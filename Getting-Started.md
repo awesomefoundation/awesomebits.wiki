@@ -8,7 +8,11 @@ To get awesomebits working locally, you should do the following steps.
 - `rake create`
 - `rake db:migrate`
 - `rake db:seed`
-- `rspec spec` to ensure that tests pass.
+- `rspec spec` to ensure that tests pass
+
+## If that doesn't work (and it probably won't)
+
+We've had a lot of reports of people having trouble getting the app up and running. [These instructions](https://docs.google.com/document/d/1dI7hETyvMRjYM3JNflCzJ_ZHd0RQVIqrgZvncva7jA4/edit) may help, and if they do prove useful, we can merge them into the README.
 
 ## Potential issues
 
